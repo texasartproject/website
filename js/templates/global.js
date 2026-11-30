@@ -1,4 +1,10 @@
 const siteHeaderTemplate = (params) => `
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KNMQH645"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+    </script>
     <nav class="navbar navbar-expand-lg container">
         <div class="container-fluid justify-content-between">
             <a class="navbar-brand" href="${window.rootPath}">Texas Art Project</a>
